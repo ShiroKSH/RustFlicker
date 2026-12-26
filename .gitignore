@@ -1,0 +1,7 @@
+/target/
+RustFlicker-data/
+*.pdb
+/.idea/
+/.vscode/
+Desktop.ini
+Thumbs.db
