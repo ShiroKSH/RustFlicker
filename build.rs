@@ -42,6 +42,8 @@ fn main() {
         .set_icon(path.to_str().unwrap())
         .set("ProductName", "RustFlicker")
         .set("FileDescription", "RustFlicker")
+        .set("CompanyName", "ShiroKSH")
+        .set("LegalCopyright", "Copyright (c) 2026 ShiroKSH")
         .set("OriginalFilename", "RustFlicker.exe")
         .compile()
         .unwrap();

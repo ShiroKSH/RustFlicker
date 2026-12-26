@@ -1,5 +1,9 @@
 # RustFlicker
 
+[Скачать RustFlicker.exe для Windows x64](https://github.com/ShiroKSH/RustFlicker/releases/latest/download/RustFlicker.exe)
+
+[ZIP-архив](https://github.com/ShiroKSH/RustFlicker/releases/latest/download/RustFlicker-Windows-x64.zip) | [Все версии и контрольные суммы](https://github.com/ShiroKSH/RustFlicker/releases)
+
 Галерея мемов, GIF и клипов для Windows на Rust и GPUI. Нажмите `Alt+V` в чате, наберите пару слов и выберите файл стрелками. По `Enter` галерея скроется, а файл попадёт в буфер обмена. Вставьте его в чат через `Ctrl+V` и проверьте вложение перед отправкой.
 
 ![Галерея RustFlicker с картинками, GIF и клипами](docs/gallery.jpg)
@@ -72,3 +76,7 @@ $env:FLICKER_TEST_VIDEO = Join-Path $env:TEMP "rustflicker-test-$([guid]::NewGui
 ffmpeg -v error -n -f lavfi -i "testsrc2=size=480x270:rate=25:duration=2" -an -c:v libx264 -pix_fmt yuv420p -crf 27 -movflags +faststart $env:FLICKER_TEST_VIDEO
 cargo test --locked -- --include-ignored
 ```
+
+## Лицензия
+
+[MIT](LICENSE)
