@@ -1,5 +1,7 @@
 # История изменений
 
+## 0.1.1 (Unreleased)
+
 ## [0.1.0](https://github.com/ShiroKSH/RustFlicker/releases/tag/v0.1.0) (2026-12-26)
 
 - Галерея для Windows на Rust и GPUI открывается по `Alt+V` и копирует исходный файл по `Enter`.
